@@ -2,12 +2,12 @@
 
 A Cooperative Dual-arm system for dynamic ball catching, coordinated to mimic human upper-body behavior (two arms moving around a shared torso-like reference with shoulder-style synchronization).
 
-![image](https://github.com/Ashray4/dual_arm_mpc_for_ball_catching/blob/main/images/Coupled_System.png)
+![image](https://github.com/Ashray4/NMPC_based_Motion_Planning_with_Adaptive_Weighting_for_Dynamic_Object_Interception/blob/main/images/Coupled_System.png)
 
 ## Ball Trajectory Interception Point Selection Algorithm
 This algorithm selects an optimal interception point from a predicted ball trajectory by filtering points within a safety region, classifying them based on proximity to an object, and choosing the point that requires minimal velocity for interception.The Code is in kalman_filter/kalman_filter_bringup/kalman_filter_action_client_3_time_based.py . 
 
-![image](https://github.com/Ashray4/dual_arm_mpc_for_ball_catching/blob/ros2/images/Point_selection_algorithm.png)
+![image](https://github.com/Ashray4/NMPC_based_Motion_Planning_with_Adaptive_Weighting_for_Dynamic_Object_Interception/blob/main/images/Point_selection_algorithm.png)
 
 ### 1. Filter Trajectory Points in Safety Region
 **Input:** Full predicted ball trajectory
@@ -55,7 +55,7 @@ Where:<br />
 
 ## Key Features and Software Stack
 
- ![image](https://github.com/Ashray4/dual_arm_mpc_for_ball_catching/blob/main/images/Software_stack.png)
+ ![image](https://github.com/Ashray4/NMPC_based_Motion_Planning_with_Adaptive_Weighting_for_Dynamic_Object_Interception/blob/main/images/Software_stack.png)
  
 - **End-to-end ROS 2 stack:** perception → prediction → planning → control (C++/Python)
 
